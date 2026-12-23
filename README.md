@@ -3,7 +3,8 @@
 An inbound voice agent, in English and Hindi, that registers a motor claim or gives the status of one. Built on Bolna for the Mesa School of Business voice AI assessment, 23 December 2026. Student project, not an official Acko service.
 
 - **Try it:** https://pranuthivedulla.github.io/acko_claimsagent/
-- **Pitch deck:** https://docs.google.com/presentation/d/1peHydZ3S9m61pxV-Xhx-5DDDDyrkSw7TVwpa6MobOsY/edit
+- **Pitch deck:** https://docs.google.com/presentation/d/1bvcVAoAG_-iri8AfAAep3gmWKDcSU02J1llYn3aQCrg/edit
+- **Recordings:** [60-second demo](https://drive.google.com/file/d/1nckrYVSRR7UczzEXkbdeXb5yvCKGKsiM/view), [full call](https://drive.google.com/file/d/1WZy3BWSGhEpnSiRHQr7GcBgJ8JCjr2jf/view)
 
 ## Files
 

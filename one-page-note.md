@@ -1,6 +1,14 @@
 # One-page note: latency, cost and business case
 
-**Latency.** Final median and worst reply delay: to be added from the demo call. In one earlier test call, three clearly measurable replies took about 1 to 2 seconds.
+**Latency.** Measured from the recording of the final demo call, from the end of the caller's speech to the start of the agent's, over 12 replies:
+
+| Measure | Time |
+|---|---|
+| Median reply | about 3 seconds |
+| Worst reply | about 4.7 seconds |
+| Policy lookup, from the end of the waiting line to the answer | about 9 seconds |
+
+Part of this is deliberate: the agent waits longer before replying, because shorter settings made it talk over callers. The policy lookup is the first thing to speed up.
 
 **Cost per call.** Bolna shows $0.04 per minute. A 3-minute call costs about ₹11 (at ₹92.4 to the dollar, 21 December 2026).
 
